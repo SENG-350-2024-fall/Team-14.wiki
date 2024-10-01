@@ -1423,7 +1423,7 @@ Patient
 </table>
 
 ## Patient Use Case Diagram
-![Patient Use Case](https://github.com/user-attachments/assets/a5f7690e-eeb9-4390-bfd8-8a19959f2c6f)
+![Patient Use Case](https://github.com/user-attachments/assets/aa389956-4fc0-460a-afd3-02d4b6806780)
 ## Admin Use Case Diagram
 ![Admin Use Case](https://github.com/user-attachments/assets/885b09e3-75f7-430a-a42c-b026aaeaef35)
 ## Emergency Doctor Use Case Diagram
