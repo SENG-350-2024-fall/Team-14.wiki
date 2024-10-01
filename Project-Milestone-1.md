@@ -1,3 +1,6 @@
+## Milestone Summary
+This project is an emergency department triaging tool to reduce unnecessary load on hospitals. This tool will help patients understand the load on emergency departments in their area, as well as determine whether they should actually go to the emergency room. The patient will either be told to stay home, to come in for physical triage or to seek some other care such as the help of a general practitioner or over the counter medication.
+
 ## Textual Descriptions
 
 
@@ -1432,3 +1435,7 @@ Patient
 ![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/Nurse%20Use%20Case%20Diagram.png)
 ## General Practitioner
 ![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/General%20Practitioner%20Use%20Case.png)
+
+## Contribution Description
+
+Our team includes Liam, Erich, Ashley and Isaac. We each brainstormed use cases for the project, as well as actors to associate with them. We came up with 14, then each member wrote use case descriptions for 3-4 use cases. We then got together and made our 5 use case diagrams, working together to build the diagrams and get them documented and put on the wiki in GitHub.
