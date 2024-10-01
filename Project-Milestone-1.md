@@ -1,6 +1,3 @@
-## Use Case Diagram
-![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/Patient%20Use%20Case.png)
-
 ## Textual Descriptions
 
 
@@ -1424,3 +1421,9 @@ Patient
    </td>
   </tr>
 </table>
+## Patient Use Case Diagram
+![Patient Use Case](https://github.com/user-attachments/assets/a5f7690e-eeb9-4390-bfd8-8a19959f2c6f)
+## Admin Use Case Diagram
+![Admin Use Case](https://github.com/user-attachments/assets/885b09e3-75f7-430a-a42c-b026aaeaef35)
+## Emergency Doctor Use Case Diagram
+![Emergency Doctor](https://github.com/user-attachments/assets/c263cea9-0ce2-4656-8382-743fd2f8ca57)
