@@ -1429,6 +1429,6 @@ Patient
 ## Emergency Doctor Use Case Diagram
 ![Emergency Doctor](https://github.com/user-attachments/assets/c263cea9-0ce2-4656-8382-743fd2f8ca57)
 ## Nurse Use Case Diagram
-https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/Nurse%20Use%20Case%20Diagram.png
+![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/Nurse%20Use%20Case%20Diagram.png)
 ## General Practitioner
-https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/General%20Practitioner%20Use%20Case.png
+![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/General%20Practitioner%20Use%20Case.png)
