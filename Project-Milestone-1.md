@@ -44,7 +44,7 @@
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Emergency Doctor, GP, Nurse
+   <td colspan="2" >Emergency Doctor, General Practitioner, Nurse
    </td>
   </tr>
   <tr>
@@ -497,7 +497,7 @@
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Patient, Nurse, GP, Emergency Doctor, Admin
+   <td colspan="2" >Patient, Nurse, General Practitioner, Emergency Doctor, Admin
    </td>
   </tr>
   <tr>
@@ -604,7 +604,7 @@
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Patient, Nurse, GP, Emergency Doctor, Admin
+   <td colspan="2" >Patient, Nurse, General Practitioner, Emergency Doctor, Admin
    </td>
   </tr>
   <tr>
@@ -779,7 +779,7 @@
    </td>
    <td>3b
    </td>
-   <td>If the healthcare professional believes that the patient should follow another course of action, they can make a recommendation: visit a primary care clinic (GP), take an over-the-counter medication, or contact a nurse
+   <td>If the healthcare professional believes that the patient should follow another course of action, they can make a recommendation: visit a primary care clinic (General Practitioner), take an over-the-counter medication, or contact a nurse
    </td>
   </tr>
 </table>
