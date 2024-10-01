@@ -1421,6 +1421,7 @@ Patient
    </td>
   </tr>
 </table>
+
 ## Patient Use Case Diagram
 ![Patient Use Case](https://github.com/user-attachments/assets/a5f7690e-eeb9-4390-bfd8-8a19959f2c6f)
 ## Admin Use Case Diagram
