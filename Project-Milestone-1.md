@@ -47,7 +47,7 @@ This project is an emergency department triaging tool to reduce unnecessary load
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Emergency Doctor, General Practitioner, Nurse
+   <td colspan="2" >Emergency Doctor, Nurse
    </td>
   </tr>
   <tr>
@@ -226,7 +226,7 @@ This project is an emergency department triaging tool to reduce unnecessary load
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Emergency Doctor, General Practitioner, Nurse
+   <td colspan="2" >Emergency Doctor, Nurse
    </td>
   </tr>
   <tr>
@@ -500,7 +500,7 @@ This project is an emergency department triaging tool to reduce unnecessary load
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Patient, Nurse, General Practitioner, Emergency Doctor, Admin
+   <td colspan="2" >Patient, Nurse, Emergency Doctor, Admin
    </td>
   </tr>
   <tr>
@@ -607,7 +607,7 @@ This project is an emergency department triaging tool to reduce unnecessary load
   <tr>
    <td><strong>Primary, Second Actors</strong>
    </td>
-   <td colspan="2" >Patient, Nurse, General Practitioner, Emergency Doctor, Admin
+   <td colspan="2" >Patient, Nurse, Emergency Doctor, Admin
    </td>
   </tr>
   <tr>
@@ -782,7 +782,7 @@ This project is an emergency department triaging tool to reduce unnecessary load
    </td>
    <td>3b
    </td>
-   <td>If the healthcare professional believes that the patient should follow another course of action, they can make a recommendation: visit a primary care clinic (General Practitioner), take an over-the-counter medication, or contact a nurse
+   <td>If the healthcare professional believes that the patient should follow another course of action, they can make a recommendation: visit a primary care clinic, take an over-the-counter medication, or contact a nurse
    </td>
   </tr>
 </table>
@@ -1433,8 +1433,6 @@ Patient
 ![Emergency Doctor](https://github.com/user-attachments/assets/c263cea9-0ce2-4656-8382-743fd2f8ca57)
 ## Nurse Use Case Diagram
 ![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/Nurse%20Use%20Case%20Diagram.png)
-## General Practitioner
-![](https://github.com/SENG-350-2024-fall/Team-2/blob/main/M1/Use%20Case%20Diagrams/General%20Practitioner%20Use%20Case.png)
 
 ## Contribution Description
 
