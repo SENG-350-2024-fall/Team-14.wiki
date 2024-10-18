@@ -4,34 +4,75 @@
 
 <table>
   <tr>
-   <td><strong>VTTicket</strong>
+   <td><strong>Virtual Triage</strong>
    </td>
-   <td colspan="2" >The ticket created when a patient enters the triaging service.
+   <td colspan="2" >The application which allows nurses to assign priority the registered patients and place them in a priority queue, to be notified when the emergency department is ready to serve them.
    </td>
   </tr>
   <tr>
+   <td><strong>VTTicket</strong>
+   </td>
+   <td colspan="2" >The ticket created when a patient enters the triaging service. Includes relevant personal information and affliction so that nurses can triage them accurately.
+   </td>
+  </tr>
   <tr>
    <td><strong>VTQueue</strong>
    </td>
-   <td colspan="2" >The queue in which VTTickets are stored, and nurses pull out of to assign priority.
+   <td colspan="2" >The queue in which VTTickets are stored, and nurses pull out of to assign priority and as a consequence triage.
    </td>
   </tr>
   <tr>
+   <td><strong>MedicalTicket</strong>
+   </td>
+   <td colspan="2" >The object a VTTicket turns into after it's been triaged and assigned a priority by the nurse.
+   </td>
+  </tr>
+  <tr>
+   <td><strong>MedicalQueue</strong>
+   </td>
+   <td colspan="2" >The queue in which MedicalTickets are stored, and doctors pull out of to treat.
+   </td>
+  </tr>
 <table>
 
 ## Class Diagram
+![image](https://github.com/user-attachments/assets/64125c3c-0f4d-4753-8308-8ada06ff772e)
+- A Aatient includes their personal info. They can register, login, logout, and enter the triage. They create VTTickets, and can be associated with MedicalTickets
+- An Admin manages doctor and nurse accounts. They login and logout, and edit medical accounts.
+- A Doctor account is created by an Admin. They can address MedicalTickets.
+- VTTickets are created when a Patient enters the triage, and belong to VTQueue.
+- EmergencyDepartment represents a hospital, and has it's own MTQueue.
+- MedicalTickets are triaged VTTickets, have a priorty and belong to an MTQueue. The priority of each ticket is updated every 30 mins.
 
 ## Collaboration Diagram
+![image](https://github.com/user-attachments/assets/47bd4f9c-cdbb-4097-81d2-4e4ec524d68e)
+The patient logs into their account, which is validated against the database. The form is then switched to a register form, where the patient enters their health info, which is then validated. This creates a VTTicket, which is added to the VTQueue. That VTTicket is now triaged by a nurse, who adds a priority, which gives it a position in the MTQueue. Every 30 mins, the priority of each ticket in the queue is incremented and resorted, until a doctor treats the tickets.
 
 ## Sequence Diagrams
 
 ### Nurse adds priority to VTTicket
-<img width="671" alt="image" src="https://github.com/user-attachments/assets/b55868ba-27c9-452d-92b2-ba517d0bf480">
-A Nurse accesses the VTQueue, the queue with 
+![image](https://github.com/user-attachments/assets/923f0e3b-91c1-4a37-8826-87765cccfc55)
+A nurse accesses the VTQueue, and is served the first ticket in the queue. The nurse then assesses the ticket, assigns it a priority, which turns it into a MedicalTicket, which gets added and sorted into the MedicalQueue. Every 30 mins, the priority of each MedicalTicket in the queue is updated to reflect the passing of time of each injury.
+
+### Patient enters the virtual triage
+![image](https://github.com/user-attachments/assets/b9df73b8-bce9-4b4c-b73c-6868e52a8791)
+The patient enters their info into a form. If their affliction is serious and time sensitive, they are given a notification to get off the application and call 911 immediately. If not, they are added to VTQueue, waiting for a nurse to triage them. If there is a duplicate entry, the entry is rejected.
+
+### Patient appointment
+![image](https://github.com/user-attachments/assets/f7a57f42-4dc1-4a8b-9857-0e74f0b9cd95)
+When a doctor picks up a ticket, the patient is notified that the department is ready for them.
+
+### Patient register
+![image](https://github.com/user-attachments/assets/52f0e635-0194-40a0-9cf2-e83c388a4fe1)
+The patient enters their personal info. If any of it is invalid, then they are served an error. If not, this info is added to the database. If there is a duplicate person, then the registration is rejected. If not, the patient is logged in and directed to the landing page.
 
 ## Activity Diagram
 
 ## State Machine Diagrams
+
+### Medical Ticket Queue
+![image](https://github.com/user-attachments/assets/f2923d5e-2abf-460c-b4f6-e7911ec8e8ef)
+MTQueue is created empty. When a MedicalTicket is added, it's added in it's proper position, so the queue is sorted. When any more tickets are added, or a doctor treats a ticket, the queue is still sorted. When ticket priorities are updated, the queue is unsorted and must be sorted again, transitioning to unsorted, and then quickly back. If for any reason the queue is reset, it returns to the empty state.
 
 ## Data Flow Diagrams
 
