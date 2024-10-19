@@ -37,7 +37,7 @@
 
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/64125c3c-0f4d-4753-8308-8ada06ff772e)
-- A Aatient includes their personal info. They can register, login, logout, and enter the triage. They create VTTickets, and can be associated with MedicalTickets
+- A patient includes their personal info. They can register, login, logout, and enter the triage. They create VTTickets, and can be associated with MedicalTickets
 - An Admin manages doctor and nurse accounts. They login and logout, and edit medical accounts.
 - A Doctor account is created by an Admin. They can address MedicalTickets.
 - VTTickets are created when a Patient enters the triage, and belong to VTQueue.
