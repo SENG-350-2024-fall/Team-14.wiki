@@ -68,6 +68,7 @@ The patient enters their personal info. If any of it is invalid, then they are s
 
 ## Activity Diagram
 
+The activity diagram displays the process of a patient opening the Mr ED webpage with the intention of seeing an emergency doctor. The patient is first prompted with the question: "Do you have an account?". If the patient does, then they are directed to login and otherwise, they must register an account before proceeding. Next, the patient will be given a virtual triage form to fill. After completing the form, the nurse will review the patient's symptoms and either notify them that they do not need to visit the ER or give their triage a priority, turning it into a medical ticket. This ticket is then inserted into the medical queue in front of all the medical tickets with lower priority. The doctor will then take the medical ticket off the queue when it reaches the front of the line.
 ## State Machine Diagrams
 
 ### Medical Ticket Queue
