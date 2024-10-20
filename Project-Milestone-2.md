@@ -35,6 +35,9 @@
   </tr>
 <table>
 
+## Incremental Construction
+GOALS for Milestone 2, 3, and 4.  REPORT what was achieved in Milestone 2 and what adjustments we had to shift to Milestone 3. 
+
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/64125c3c-0f4d-4753-8308-8ada06ff772e)
 - A patient includes their personal info. They can register, login, logout, and enter the triage. They create VTTickets, and can be associated with MedicalTickets
@@ -50,13 +53,13 @@ The patient logs into their account, which is validated against the database. Th
 
 ## Sequence Diagrams
 
-### Nurse adds priority to VTTicket
+### Nurse Adds Priority to VTTicket
 ![image](https://github.com/user-attachments/assets/923f0e3b-91c1-4a37-8826-87765cccfc55)
 A nurse accesses the VTQueue, and is served the first ticket in the queue. The nurse then assesses the ticket, assigns it a priority, which turns it into a MedicalTicket, which gets added and sorted into the MedicalQueue. Every 30 mins, the priority of each MedicalTicket in the queue is updated to reflect the passing of time of each injury.
 
-### Patient enters the virtual triage
+### Patient Enters the Virtual Triage
 ![image](https://github.com/user-attachments/assets/b9df73b8-bce9-4b4c-b73c-6868e52a8791)
-The patient enters their info into a form. If their affliction is serious and time sensitive, they are given a notification to get off the application and call 911 immediately. If not, they are added to VTQueue, waiting for a nurse to triage them. If there is a duplicate entry, the entry is rejected.
+The patient enters their info into a virtual triage form. If their affliction is serious and time sensitive, they are given a notification to get off the application and call 911 immediately. If not, they are added to VTQueue, waiting for a nurse to triage them. If there is a duplicate entry, the entry is rejected.
 
 ### Patient appointment
 ![image](https://github.com/user-attachments/assets/f7a57f42-4dc1-4a8b-9857-0e74f0b9cd95)
@@ -71,13 +74,26 @@ The patient enters their personal info. If any of it is invalid, then they are s
 All users—patients, doctors, nurses, and administrators—can log in to their Mr ED account using their email (as the username) and password. After entering the credentials, the login request is sent to the authentication server, which then retrieves the user information from the database. If the credentials are valid, the user is successfully logged in and the landing page is displayed. If the credentials are invalid, an error message is shown to the user.
 
 ## Activity Diagram
+![image](https://github.com/user-attachments/assets/0f0191bf-d3ec-4fe2-b62b-af2878265fd8)
+The activity diagram displays the process of a patient opening the Mr ED webpage with the intention of seeing an emergency doctor. The patient is first prompted with the question: "Do you have an account?". If the patient does, they are directed to login. Otherwise, they must register an account before proceeding. Next, the patient will be given a virtual triage form to fill. After completing the form, the nurse will review the patient's symptoms and either notify them that they do not need to visit the ER or give their triage a priority, turning it into a medical ticket. This ticket is then inserted into the medical queue in front of all the medical tickets with lower priority. The doctor will then take the medical ticket off the queue when it reaches the front of the line.
 
-The activity diagram displays the process of a patient opening the Mr ED webpage with the intention of seeing an emergency doctor. The patient is first prompted with the question: "Do you have an account?". If the patient does, then they are directed to login and otherwise, they must register an account before proceeding. Next, the patient will be given a virtual triage form to fill. After completing the form, the nurse will review the patient's symptoms and either notify them that they do not need to visit the ER or give their triage a priority, turning it into a medical ticket. This ticket is then inserted into the medical queue in front of all the medical tickets with lower priority. The doctor will then take the medical ticket off the queue when it reaches the front of the line.
 ## State Machine Diagrams
 
-### Medical Ticket Queue
+### Virtual Triage Ticket (VTTicket)
+![image](https://github.com/user-attachments/assets/52cf1fe1-8054-4633-a153-6e3081941eca)
+A Virtual Triage Ticket (VTTicket) is created when a patient submits a virtual triage form with their symptoms, preferred hospital (based on wait time), and required personal information. Once the VTTicket is created, it is analyzed for key high-risk symptoms. If a high-risk symptom has been identified, the patient is notified to call 911 and the VTTicket is marked as "Processed" and deleted. Otherwise, the VTTicket is added to the end of the Virtual Triage Queue. The VTTicket is marked as "Under Review" when a nurse selects the ticket, reviews the information, and recommends a course of action to the patient. After the course of action is determined, the VTTicket is removed from the VTQueue, marked as "Processed", and deleted. Alternatively, the patient can cancel their VTTicket while waiting in the queue. This removes the ticket from the queue and deletes it. 
+
+### Virtual Triage Queue (VTQueue)
+![image](https://github.com/user-attachments/assets/d04a7cbe-484f-4a72-83da-82d1e2fb34c4)
+The Virtual Triage Queue is created empty. When a VTTicket is added to the queue, the queue is "Active". A VTTicket is added to the end of the queue. If for any reason the queue is reset, it returns to the empty state. 
+
+### Medical Ticket Queue (MTQueue)
 ![image](https://github.com/user-attachments/assets/f2923d5e-2abf-460c-b4f6-e7911ec8e8ef)
-MTQueue is created empty. When a MedicalTicket is added, it's added in it's proper position, so the queue is sorted. When any more tickets are added, or a doctor treats a ticket, the queue is still sorted. When ticket priorities are updated, the queue is unsorted and must be sorted again, transitioning to unsorted, and then quickly back. If for any reason the queue is reset, it returns to the empty state.
+MTQueue is created empty. When a Medical Ticket is added, it's added in it's proper position, so the queue is sorted. When any more tickets are added, or a doctor treats a ticket, the queue is still sorted. When ticket priorities are updated, the queue is unsorted and must be sorted again, transitioning to unsorted, and then quickly back. If for any reason the queue is reset, it returns to the empty state.
+
+### Medical Ticket
+![image](https://github.com/user-attachments/assets/710dd4e4-48e3-44f2-86e2-e22d4a55cf45)
+A Medical Ticket is created when a nurse reviews a Virtual Triage Ticket and determines that the patient should visit the ER. Once the Medical Ticket is created, it is added to the Medical Ticket Queue based its priority. The Medical Ticket is marked as "Under Review" when the doctor selects the ticket, reviews the information, and treats the patient. After the patient is treated, the Medical Ticket is removed from the Medial Ticket Queue and deleted.
 
 ## Data Flow Diagrams
 
@@ -90,3 +106,5 @@ MTQueue is created empty. When a MedicalTicket is added, it's added in it's prop
 ## Implementation
 
 ## Contributions
+The following outlines the contributions made by each team member:
+* Ashley: 
