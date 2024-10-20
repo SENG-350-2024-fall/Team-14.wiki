@@ -66,6 +66,9 @@ When a doctor picks up a ticket, the patient is notified that the department is 
 ![image](https://github.com/user-attachments/assets/52f0e635-0194-40a0-9cf2-e83c388a4fe1)
 The patient enters their personal info. If any of it is invalid, then they are served an error. If not, this info is added to the database. If there is a duplicate person, then the registration is rejected. If not, the patient is logged in and directed to the landing page.
 
+### User Login
+All users—patients, doctors, nurses, and administrators—can log in to their Mr ED account using their email (as the username) and password. After entering the credentials, the login request is sent to the authentication server, which then retrieves the user information from the database. If the credentials are valid, the user is successfully logged in and the landing page is displayed. If the credentials are invalid, an error message is shown to the user.
+
 ## Activity Diagram
 
 The activity diagram displays the process of a patient opening the Mr ED webpage with the intention of seeing an emergency doctor. The patient is first prompted with the question: "Do you have an account?". If the patient does, then they are directed to login and otherwise, they must register an account before proceeding. Next, the patient will be given a virtual triage form to fill. After completing the form, the nurse will review the patient's symptoms and either notify them that they do not need to visit the ER or give their triage a priority, turning it into a medical ticket. This ticket is then inserted into the medical queue in front of all the medical tickets with lower priority. The doctor will then take the medical ticket off the queue when it reaches the front of the line.
