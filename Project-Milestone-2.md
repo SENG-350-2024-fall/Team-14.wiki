@@ -106,5 +106,8 @@ A Medical Ticket is created when a nurse reviews a Virtual Triage Ticket and det
 ## Implementation
 
 ## Contributions
-The following outlines the contributions made by each team member:
-* Ashley: 
+It is important to recognize the each group member attended every team meeting during this Milestone. The following outlines the specific contributions made by each team member.:
+* Ashley: Completed the User Login Sequence Diagram, as well as the Virtual Triage Ticket, Virtual Triage Queue, and Medical Ticket State Machines. Also assisted with the Level 0 Data Flow Diagram and Class Diagram. Worked on the back-end code implementation of the login page.
+* Issac:
+* Liam: 
+* Erich:  
