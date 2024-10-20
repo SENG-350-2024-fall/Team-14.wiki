@@ -67,7 +67,7 @@ When a doctor picks up a ticket, the patient is notified that the department is 
 The patient enters their personal info. If any of it is invalid, then they are served an error. If not, this info is added to the database. If there is a duplicate person, then the registration is rejected. If not, the patient is logged in and directed to the landing page.
 
 ### User Login
-
+![image](https://github.com/user-attachments/assets/45814831-7a05-4a59-8867-b73b10ab9633)
 All users—patients, doctors, nurses, and administrators—can log in to their Mr ED account using their email (as the username) and password. After entering the credentials, the login request is sent to the authentication server, which then retrieves the user information from the database. If the credentials are valid, the user is successfully logged in and the landing page is displayed. If the credentials are invalid, an error message is shown to the user.
 
 ## Activity Diagram
