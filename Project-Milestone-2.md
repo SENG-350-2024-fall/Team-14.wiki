@@ -111,6 +111,9 @@ The Level 0 Data Flow Diagram shows how data is to flow within the general proce
 The Level 1 Data Flow Diagram shows how data flows within the processes in the system on a lower level. This diagram primarily expands on the Accounts and Virtual Triage processes, providing a more detailed explanation of the differences in information/data sent between actors and processes.
 
 ## Entity Relationship Diagram
+![image](https://github.com/user-attachments/assets/86b35ab5-24cd-4899-947b-d1c245b90776)
+
+The diagram includes several key entities such as Patient, Doctor, Nurse, Admin, Medical Ticket (MT Ticket), VT Ticket, MT Queue, VT Queue, and Emergency Department. The Patient entity contains attributes like healthNumber, dateOfBirth, and fullName, and is connected to the Medical Ticket entity, indicating that a patient fills out a medical ticket. The Doctor and Nurse entities are linked to the Medical Ticket and VT Ticket entities, representing their roles in treating patients and managing tickets. The Admin entity creates accounts for the system. The queues, VT Queue and MT Queue, manage ticket placements for virtual and medical tickets, with priority levels indicated for medical tickets. The relationships show the flow of tickets between patients, queues, and emergency departments, highlighting the interaction between healthcare professionals and the system.
 
 ## Component Diagram
 ![Component Diagram](https://github.com/user-attachments/assets/d8c16afd-ef69-4240-a7af-6a6297eb2c7b)
