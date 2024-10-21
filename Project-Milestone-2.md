@@ -97,13 +97,28 @@ MTQueue is created empty. When a Medical Ticket is added, it's added in it's pro
 ![image](https://github.com/user-attachments/assets/710dd4e4-48e3-44f2-86e2-e22d4a55cf45)
 A Medical Ticket is created when a nurse reviews a Virtual Triage Ticket and determines that the patient should visit the ER. Once the Medical Ticket is created, it is added to the Medical Ticket Queue based its priority. The Medical Ticket is marked as "Under Review" when the doctor selects the ticket, reviews the information, and treats the patient. After the patient is treated, the Medical Ticket is removed from the Medial Ticket Queue and deleted.
 
+### Account
+![Blank diagram](https://github.com/user-attachments/assets/690d85ae-961a-4721-b20f-edf6fc34b1f5)
+An account is created when a user registers with the system. Once created, the account can change between logged in and logged out states. In a logged in state, the user can edit account details while remaining in the logged in state. While, the logged out state does not permit any modifications or actions.
+
 ## Data Flow Diagrams
+### Level 0
+![DFD Level 0](https://github.com/user-attachments/assets/e1fb2e61-a4ec-4234-8cb0-2aa1f444b733)
+The Level 0 Data Flow Diagram shows how data is to flow within the general processes in system, these being Accounts, Virtual Triage, Medical Queue, and Appointments. Each actor provides specific information/data to each of the processes as specified in the diagram.
+
+### Level 1
+![DFD Level 1](https://github.com/user-attachments/assets/66af69c2-dd9d-4f84-a9f1-6053d1923adb)
+The Level 1 Data Flow Diagram shows how data flows within the processes in the system on a lower level. This diagram primarily expands on the Accounts and Virtual Triage processes, providing a more detailed explanation of the differences in information/data sent between actors and processes.
 
 ## Entity Relationship Diagram
 
 ## Component Diagram
+![Component Diagram](https://github.com/user-attachments/assets/d8c16afd-ef69-4240-a7af-6a6297eb2c7b)
+The Virtual Triage subsystem encompasses various components as shown in the diagram. These components interact with each other in a sequence like manner, where one cannot exist without one or more of the previous component.
 
 ## Deployment Diagram
+![Deployment Diagram](https://github.com/user-attachments/assets/998aa41c-49b7-4473-9c57-dbf5781085bf)
+The deployment of the application will involve two main components, the host machine and the users machine. The users machine will communicate with a host machine for all information stored involving the application. The users machine's main responsibility will be displaying the application interface on the GUI.
 
 ## Implementation
 
