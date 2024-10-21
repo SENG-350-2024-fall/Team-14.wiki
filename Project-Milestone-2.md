@@ -1,5 +1,5 @@
 ## Milestone Summary
-
+During this milestone, we documented and Mr. ED, and implemented a frontend login screen supported by a backend database.
 ## Useful Terms
 
 <table>
@@ -106,8 +106,8 @@ A Medical Ticket is created when a nurse reviews a Virtual Triage Ticket and det
 ## Implementation
 
 ## Contributions
-It is important to recognize the each group member attended every team meeting during this Milestone. The following outlines the specific contributions made by each team member.:
+It is important to recognize the each group member attended every team meeting during this Milestone. The following outlines the specific contributions made by each team member:
 * Ashley: Completed the User Login Sequence Diagram, as well as the Virtual Triage Ticket, Virtual Triage Queue, and Medical Ticket State Machines. Also assisted with the Level 0 Data Flow Diagram, Class Diagram, and reviewing other diagrams. Worked on the back-end code implementation of the login page.
-* Issac:
+* Isaac: Completed the Nurse Adds Priority to VTTicket, Patient Enters the Virtual Triage, and Patient appointment sequence diagrams, as well as the Collaboration diagram, and the MTQueue state machine diagram. Also assisted with the Level 0 Data Flow Diagram, Class Diagram, and reviewing other diagrams. Worked on the front-end code implementation of the login page.
 * Liam: 
 * Erich:  
