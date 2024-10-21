@@ -127,4 +127,4 @@ It is important to recognize the each group member attended every team meeting d
 * Ashley: Completed the User Login Sequence Diagram, as well as the Virtual Triage Ticket, Virtual Triage Queue, and Medical Ticket State Machines. Also assisted with the Level 0 Data Flow Diagram, Class Diagram, and reviewing other diagrams. Worked on the back-end code implementation of the login page.
 * Isaac: Completed the Nurse Adds Priority to VTTicket, Patient Enters the Virtual Triage, and Patient appointment sequence diagrams, as well as the Collaboration diagram, and the MTQueue state machine diagram. Also assisted with the Level 0 Data Flow Diagram, Class Diagram, and reviewing other diagrams. Worked on the front-end code implementation of the login page.
 * Liam: 
-* Erich:  
+* Erich: Completed the Level 0 and Level 1 Data Flow Diagrams, Component Diagram, Deployment Diagram, and the Account State Machine Diagram. Assisted with the Class Diagram and reviewing diagrams. Worked on the back-end code implementation of the login page.
