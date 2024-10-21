@@ -36,7 +36,9 @@ During this milestone, we documented and Mr. ED, and implemented a frontend logi
 <table>
 
 ## Incremental Construction
-GOALS for Milestone 2, 3, and 4.  REPORT what was achieved in Milestone 2 and what adjustments we had to shift to Milestone 3. 
+Milestone 2: Initial planning and development
+Milestone 3: Application development
+Milestone 4: Testing and documentation 
 
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/64125c3c-0f4d-4753-8308-8ada06ff772e)
