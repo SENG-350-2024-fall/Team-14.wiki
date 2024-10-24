@@ -56,6 +56,7 @@ A nurse accesses the VTQueue, and is served the first ticket in the queue. The n
 
 ### Patient Enters the Virtual Triage
 ![image](https://github.com/user-attachments/assets/b9df73b8-bce9-4b4c-b73c-6868e52a8791)
+
 The patient enters their info into a virtual triage form. If their affliction is serious and time sensitive, they are given a notification to get off the application and call 911 immediately. If not, they are added to VTQueue, waiting for a nurse to triage them. If there is a duplicate entry, the entry is rejected.
 
 ### Patient appointment
