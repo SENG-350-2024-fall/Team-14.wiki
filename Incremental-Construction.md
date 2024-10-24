@@ -4,6 +4,7 @@ To maintain effective time management and ensure clarity of our team's responsib
 * Milestone 4: Milestone 4 focuses on two main goals. First, we will aim to have 100% of the code completed. Second, all required documentation for Mr. ED will be finalized to have a comprehensive reference for future users and developers. 
 
 **Milestone 2**
+
 At the end of Milestone 2, we have written the necessary code to set the stage for our Mr. ED web application. We first divided into teams of 2 with one team working on the front-end setup and the other dealing with the back-end and database. As a group, the decision was made to use use ReactJS for the front-end, Python for the back-end, and MongoDB for the database. The front-end team has successfully created a webpage with a simple Mr. ED header and a hamburger drop down menu with 3 options: Home, Register and Login. The appearance of the webpage is professional and clean due to the use of bootstrap. The back-end team has successfully implemented the login APIs.
 
 The front-end, back-end, and database are not connected. The intention was to have this completed before the end of Milestone 2, but there were difficulties with determining how to create this connection with MongoDB. Therefore, this task has been shifted to Milestone 3. We will also continue to improve the Login and Register pages of Mr. ED throughout Milestone 3. 
