@@ -4,7 +4,7 @@ install react: https://www.freecodecamp.org/news/how-to-install-react-a-step-by-
 
 run web app: 
 
-'pip install -r requirements.txt`
+`pip install -r requirements.txt`
 `npm install`
 `npm run dev`
 
