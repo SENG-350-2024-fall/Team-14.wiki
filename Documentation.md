@@ -9,3 +9,7 @@ run web app:
 
 run database:
 `uvicorn main:app --host 127.0.0.1 --port 8000 --reload`
+
+# Database hosting
+
+Database is hosted on MongoDB Compass. Everyone on the team has read/write access. The connection string for the database in Compass is `mongodb+srv://admin:admin@mrcluster.lrupm.mongodb.net/`.
