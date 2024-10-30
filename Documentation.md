@@ -8,4 +8,4 @@ run web app:
 `npm run dev`
 
 run database:
-`python3 main.py`
+`uvicorn main:app --host 127.0.0.1 --port 8000 --reload`
