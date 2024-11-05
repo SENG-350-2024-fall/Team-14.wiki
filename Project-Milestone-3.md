@@ -346,7 +346,7 @@ async def delete_existing_ticket(ticket_id: int):
 ERICH PUT STATE PATTERN HERE:
 
 
-# Design Diagrams
+# Design Diagrams Modifications
 
 ## Sequence Diagrams
 ### Create/Register Account
