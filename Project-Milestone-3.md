@@ -387,7 +387,11 @@ In order to better reflect the current state of our code, we edited the relation
 
 Changed any reference of a Queue to Database due to our decision to remove queues from our design.
 
+## Component Diagram
 
+![image](https://github.com/user-attachments/assets/dd7b5d45-0dd8-41cd-b6dc-629aaca24762)
+
+Removed Queues and added Tickets to more accurately reflect the state of the system.
 
 # Contributions
 
