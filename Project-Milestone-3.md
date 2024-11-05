@@ -351,14 +351,17 @@ ERICH PUT STATE PATTERN HERE:
 ## Sequence Diagrams
 ### Create/Register Account
 ![image](https://github.com/user-attachments/assets/9d52c417-3a60-41a6-b692-2c7755051f91)
+
 Account information was expanded to accurately reflect the patient being treated. Object interactions were updated to accurately reflect the communication between them.
 
 ### Enter Virtual Triage
 ![image](https://github.com/user-attachments/assets/3f48788b-8798-4fc4-8521-2db4d03499c5)
+
 Ticket information was slightly modified to reflect better object orientation. Object interactions were updated to accurately reflect the communication between them.
 
 ### Patient Login
 ![image](https://github.com/user-attachments/assets/b6f7cb97-febe-44dd-8d6b-279864da8ba6)
+
 Object interactions were updated to accurately reflect the communication between them. Removed Authentication Server as it was not required.
 
 # Contributions
