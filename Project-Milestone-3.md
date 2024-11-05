@@ -4,6 +4,15 @@ Work through the checklist to decide how to address your system's quality attrib
 
 ![image](https://github.com/user-attachments/assets/c5167eba-16ad-4374-9767-44c134ce4c97)
 
+## Exception Handling
+each fetch is checked
+
+## Graceful Degradation
+login and enter tell the user gracefully it didn't work
+
+## Sanity Checking
+https://react-bootstrap.netlify.app/docs/forms/form-control/
+
 
 ## Design Patterns
 
