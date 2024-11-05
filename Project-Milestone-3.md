@@ -429,8 +429,19 @@ Removed the Queue object in order to replace with database.
 Removed the diagram as we decided not to dynamically update the priority of each ticket, as it was deemed beyond the scope of this project.
 
 ### Virtual Triage Ticket
+![image](https://github.com/user-attachments/assets/96139d3a-55ca-41e5-a21f-f481d4b97fa2)
 
 Slightly changed wording of transitions to reflect system.
+
+### Database
+![image](https://github.com/user-attachments/assets/483d5397-daae-4e18-be21-eee7b2d2e9bb)
+
+Changed from Virtual Triage Queue to reflect new sorting system, using priority from the database instead of a dynamic syste.
+
+### Medical Ticket
+![image](https://github.com/user-attachments/assets/cc7b7589-470a-4c7f-a510-8bb8d9c4b3fd)
+
+Removed any mention of Queues and replaced them with database.
 
 # Contributions
 
