@@ -445,4 +445,7 @@ Removed any mention of Queues and replaced them with database.
 
 # Contributions
 
-Summarize the contributions made by each team member. (Point out the sections/parts each group member was "most responsible" for.)
+## Isaac Northrop
+* Planned design patterns and availability
+* Updated diagrams
+* Implemented Enter Virtual Triage component for front and back end
