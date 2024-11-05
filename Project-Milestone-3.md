@@ -343,7 +343,17 @@ async def delete_existing_ticket(ticket_id: int):
     return await delete_ticket(ticket_id)
 ```
 
-ERICH PUT STATE PATTERN HERE:
+## State Pattern
+The state pattern defines the status of the tickets throughout the application. The tickets have two main states: Triage and Medical.
+
+- **Model**
+```python
+class MedicalTicket( BaseModel ):
+    VTticketID: int
+    priority: int
+    startTime: str
+```
+
 
 
 # Design Diagrams Modifications
