@@ -399,6 +399,14 @@ Removed Queues and added Tickets to more accurately reflect the state of the sys
 
 The Collaboration diagram was updated to eliminate queue implementation and the continuous sorting of the medical ticket list as this was decided to be outside the scope of this project.
 
+## Data Flow Diagrams
+### Level 0
+
+![image](https://github.com/user-attachments/assets/97247a1e-d10f-4aaf-9160-414ad24d580b)
+
+Removed the Queue object in order to replace with database.
+
+### Level 1
 
 
 # Contributions
