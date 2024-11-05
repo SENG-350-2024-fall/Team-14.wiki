@@ -422,6 +422,16 @@ Removed the Queue object in order to replace with database.
 
 Removed the Queue object in order to replace with database.
 
+## State Machine
+
+### Medical Ticket Queue
+
+Removed the diagram as we decided not to dynamically update the priority of each ticket, as it was deemed beyond the scope of this project.
+
+### Virtual Triage Ticket
+
+Slightly changed wording of transitions to reflect system.
+
 # Contributions
 
 Summarize the contributions made by each team member. (Point out the sections/parts each group member was "most responsible" for.)
