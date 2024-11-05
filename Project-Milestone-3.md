@@ -313,9 +313,14 @@ async def delete_existing_ticket(ticket_id: int):
 ERICH PUT STATE PATTERN HERE:
 
 
-# Design Diagrams and System Description
+# Design Diagrams
 
-Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
+## Sequence Diagrams
+### Create/Register Account
+Account information was expanded to accurately reflect the patient being treated. Object interactions were updated to accurately reflect the communication between them.
+
+### Enter Virtual Triage
+Ticket information was slightly modified to reflect better object orientation.
 
 # Contributions
 
