@@ -10,3 +10,7 @@ At the end of Milestone 2, we have written the necessary code to set the stage f
 The front-end, back-end, and database are not connected. The intention was to have this completed before the end of Milestone 2, but there were difficulties with determining how to create this connection with MongoDB. Therefore, this task has been shifted to Milestone 3. We will also continue to improve the Login and Register pages of Mr. ED throughout Milestone 3. 
 
 This milestone is one of three major design and construction sprints. Your system is not expected to be complete at the end of milestone 2, but defined parts of it should be implemented (Coded). Make sure that you deliberately plan the parts that you want to finish in this "sprint" and code, respectively.
+***
+**Milestone 3**
+
+At the end of Milestone 3, we have implemented the majority of the application functionality. We divided the major features amongst our members for each person to implement. These features include: registering an account, logging into an account, viewing emergency department wait times, and registering for the virtual triage. Together, these features will make up about 80% of our total code.
