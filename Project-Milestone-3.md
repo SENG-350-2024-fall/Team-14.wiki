@@ -453,3 +453,8 @@ Removed any mention of Queues and replaced them with database.
 * Planned design patterns and availability
 * Updated diagrams
 * Implemented Enter Virtual Triage component for front and back end
+
+## Ashley McPherson
+* Completed the front-end and back-end development of the Register (Create Account) page on the Mr. ED application
+* Implemented sanity checks
+* Updated diagrams 
