@@ -1,8 +1,23 @@
 # Architectural Tactics for Availability
 
-Work through the checklist to decide how to address your system's quality attribute of Availability. Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least five architectural availability tactics. Implement the code for these five architectural tactics in your project. On your Wiki, create a section "Architecture Tactics - Availability" where you (1) include your checklist or set of questions/criteria to assess and evaluate architecture tactic, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) how you plan to test whether your quality attribute objective will be met. 
-
 ## Exception Handling
+
+In the frontend, every time we make a POST request with Axiom, we ensure the frontend doesn't crash if the response isn't successful.
+
+```
+axios
+    .post('http://localhost:8000/triage/triage-tickets', data)
+    .then(response => {
+        setMessage(response.data.message);
+        const { symptoms } = response.data;
+        // Redirect to homepage using navigate
+        navigate('/patientWaiting'); // Replace '/' with the homepage URL if needed
+    })
+    .catch(error => {
+        console.error(error);
+        setMessage(error.response?.data?.detail || 'Error registering. Please try again.');
+    });
+```
 
 ## Graceful Degradation
 login and enter tell the user gracefully it didn't work
