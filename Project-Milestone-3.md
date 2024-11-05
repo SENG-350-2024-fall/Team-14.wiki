@@ -346,7 +346,7 @@ async def delete_existing_ticket(ticket_id: int):
 ## State Pattern
 The state pattern defines the status of the tickets throughout the application. The tickets have two main states: Triage and Medical.
 
-- **Model**
+- **Model**: The MedicalTicket model in Medical.py defines the structure of the data
 ```python
 class MedicalTicket( BaseModel ):
     VTticketID: int
