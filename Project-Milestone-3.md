@@ -468,6 +468,7 @@ Removed any mention of Queues and replaced them with database.
 * Wrote the triage_service.py and triage_route.py in the back-end in order to connect to the MongoDB database and establish api endpoints for the nurse triaging.
 * Extensively tested triaging from the nurse perspective
 * Helped improve the triage page from the user perspective
+* Wrote the following design pattern sections: Decorator, Observer, Factory and MVC
 * Updated and wrote change descriptions for: ERD diagram, Swimlane activity diagram and Collaboration diagram
 
 ## Erich Rueben
