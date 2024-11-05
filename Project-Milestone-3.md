@@ -62,15 +62,20 @@ In our database hosting service, MongoDB Compass, we maintain replica sets of th
 4. Restart mongoDB service with `sudo systemctl start mongod` in the terminal to restore default system state.
 
 ## Transactions
-CORS
+
+When sending HTTP requests, the system uses Cross-Origin Resource Sharing (CORS) when sending requests. This service restricts access to the API to certain endpoints. CORS prevents downtime by preventing malicious hosts from DDOSing our API.
+
+### Checklist
+* Can the allowed addresses access the API?
+* Are unauthorized addresses denied access to the API?
+
+### Testing
+1. Issue a POST request from an accepted address. The request is authorized.
+2. Issue a POST request from an unauthorized address. The request is declined.
 
 # Design Patterns
 
-For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
-
-LIAM PUT COPILOT HERE:
-
-## 1. Decorator Pattern
+## Decorator Pattern
 
 The Decorator pattern allows behavior to be added to individual objects, dynamically, without affecting the behavior of other objects from the same class. In your project, this pattern is evident in the use of decorators in FastAPI.
 
@@ -96,7 +101,7 @@ app.add_middleware(
 )
 ```
 
-## 2. Observer Pattern
+## Observer Pattern
 
 The Observer pattern is used to allow an object to notify other objects about changes in its state. In your project, this pattern is evident in the use of React's `useEffect` hook, which allows components to react to changes in state or props.
 
@@ -122,7 +127,7 @@ useEffect(() => {
 }, []);
 ```
 
-## 3. Factory Pattern
+## Factory Pattern
 
 The Factory pattern is used to create objects without specifying the exact class of object that will be created. In your project, this pattern is evident in the creation of `VTTicket` instances from the data fetched from the database.
 
@@ -139,7 +144,7 @@ async def get_tickets() -> List[VTTicket]:
         raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail=str(e))
 ```
 
-## 4. Model-View-Controller (MVC) Pattern
+## Model-View-Controller (MVC) Pattern
 
 The MVC pattern separates an application into three main components: Model, View, and Controller. This separation helps in organizing the code and promoting reusability and maintainability.
 
