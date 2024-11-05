@@ -387,7 +387,7 @@ Replaced MTQueue with the Database because it is unnecessary.
 
 ## Entity Relationship Diagram
 
-<img width="894" alt="Screenshot 2024-11-04 at 11 28 45 PM" src="https://github.com/user-attachments/assets/17676086-09b8-4091-9692-ce41e7e313f8">
+<img width="988" alt="Screenshot 2024-11-05 at 12 54 22 AM" src="https://github.com/user-attachments/assets/01793f32-f53c-4fb1-a762-0919b8b7b7ae">
 
 In order to better reflect the current state of our code, we edited the relationships, removed some entities altogether and updated the attributes. The entities that we removed were both the medical queue and the virtual triage queue as we plan to simply sort these tickets by timestamp in order to avoid the increased complexity that comes with queues. Since these entities were connected to multiple relationships, these relationships also changed. Finally, the attributes of Patient and VT Ticket were updated.
 
