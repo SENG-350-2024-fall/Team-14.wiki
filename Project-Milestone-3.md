@@ -393,6 +393,14 @@ Changed any reference of a Queue to Database due to our decision to remove queue
 
 Removed Queues and added Tickets to more accurately reflect the state of the system.
 
+## Collaboration Diagram
+
+<img width="1030" alt="Screenshot 2024-11-05 at 12 22 22 AM" src="https://github.com/user-attachments/assets/446cc8e4-de01-47fa-a7a7-ffd06ade156f">
+
+The Collaboration diagram was updated to eliminate queue implementation and the continuous sorting of the medical ticket list as this was decided to be outside the scope of this project.
+
+
+
 # Contributions
 
 Summarize the contributions made by each team member. (Point out the sections/parts each group member was "most responsible" for.)
