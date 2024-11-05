@@ -27,7 +27,16 @@ axios
 2. In `EnterVirtualTriage.js`, in the address field of the axiom post request in `handleEnter()`, and change to `http://localbadhost:8000/triage/triage-tickets`. Submit a ticket as normal. Request is denied, error message "Error registering. Please try again." is issued.
 
 ## Graceful Degradation
-login and enter tell the user gracefully it didn't work
+
+In the frontend, when the user enters invalid information, they are informed via error message that they've entered the wrong input without breaking the application.
+
+### Checklist
+* Does the form allow correct inputs?
+* Does the form gracefully handle incorrect inputs?
+
+### Testing
+1. In the register form, enter correct inputs for each field. When submitting, the form is accepted.
+2. In the register form, enter incorrect inputs for email and birthday. When submitting, the form displays error messages for the email and birthday fields.
 
 ## Sanity Checking
 https://react-bootstrap.netlify.app/docs/forms/form-control/
