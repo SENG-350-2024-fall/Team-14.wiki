@@ -2,10 +2,7 @@
 
 Work through the checklist to decide how to address your system's quality attribute of Availability. Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least five architectural availability tactics. Implement the code for these five architectural tactics in your project. On your Wiki, create a section "Architecture Tactics - Availability" where you (1) include your checklist or set of questions/criteria to assess and evaluate architecture tactic, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) how you plan to test whether your quality attribute objective will be met. 
 
-![image](https://github.com/user-attachments/assets/c5167eba-16ad-4374-9767-44c134ce4c97)
-
 ## Exception Handling
-each fetch is checked
 
 ## Graceful Degradation
 login and enter tell the user gracefully it didn't work
@@ -14,7 +11,18 @@ login and enter tell the user gracefully it didn't work
 https://react-bootstrap.netlify.app/docs/forms/form-control/
 
 ## Shadow
-replica set in compass
+
+In our database hosting service, we maintain replica sets of the data. The database cluster has a primary node and two secondary nodes. The primary node fields read and write calls from our API, and the secondary nodes remain ready to switchover in the event of a failure. The nodes communicate via heartbeat to maintain connectivity.
+
+### Checklist:
+* Are the nodes synchronized?
+* Are the nodes consistent?
+* Are the nodes maintaining communication?
+* Do the nodes failover successfully?
+* Do the nodes failover consistently and quickly enough?
+
+### Testing
+
 
 ## Transactions
 CORS
