@@ -466,3 +466,8 @@ Removed any mention of Queues and replaced them with database.
 * Extensively tested triaging from the nurse perspective
 * Helped improve the triage page from the user perspective
 * Updated and wrote change descriptions for: ERD diagram, Swimlane activity diagram and Collaboration diagram
+
+## Erich Rueben
+* Completed the back-end development of the Login and Nurse priority feature
+* Helped update diagrams
+* Structured backend and database
