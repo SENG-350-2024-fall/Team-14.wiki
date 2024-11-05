@@ -349,20 +349,32 @@ ERICH PUT STATE PATTERN HERE:
 # Design Diagrams Modifications
 
 ## Sequence Diagrams
+For all sequence diagrams, object interactions were updated to accurately reflect the communication between them.
 ### Create/Register Account
 ![image](https://github.com/user-attachments/assets/9d52c417-3a60-41a6-b692-2c7755051f91)
 
-Account information was expanded to accurately reflect the patient being treated. Object interactions were updated to accurately reflect the communication between them.
+Account information was expanded to accurately reflect the patient being treated.
 
 ### Enter Virtual Triage
 ![image](https://github.com/user-attachments/assets/3f48788b-8798-4fc4-8521-2db4d03499c5)
 
-Ticket information was slightly modified to reflect better object orientation. Object interactions were updated to accurately reflect the communication between them.
+Ticket information was slightly modified to reflect better object orientation.
 
 ### Patient Login
 ![image](https://github.com/user-attachments/assets/b6f7cb97-febe-44dd-8d6b-279864da8ba6)
 
-Object interactions were updated to accurately reflect the communication between them. Removed Authentication Server as it was not required.
+Removed Authentication Server as it was not required.
+
+### Patient Appointment
+![image](https://github.com/user-attachments/assets/65a6f3b9-1c42-44ad-910e-5f3984f81bdc)
+
+Replaced MTQueue with the Database because it is unnecessary.
+
+### VTTicket to MedicalTicket
+![image](https://github.com/user-attachments/assets/abf2c98e-6b0c-4bce-9626-c5fc86167c83)
+
+Replaced MTQueue with the Database because it is unnecessary.
+
 
 # Contributions
 
