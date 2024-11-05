@@ -1,6 +1,3 @@
-# System Description
-The Mr. ED application helps healthcare professionals efficiently manage patient triage by displaying a list of incoming tickets with essential patient details. Nurses can view each patient’s symptoms, and other relevant information, assess the severity of their condition, and assign a priority level. Once prioritized, the nurse submits the ticket, which triggers the process for further medical attention. The app is designed to be intuitive, with a simple and responsive interface that makes it easy for healthcare staff to quickly review and prioritize patient needs, ensuring urgent cases are attended to promptly and streamlining the overall workflow in busy medical settings. Furthermore, the application displays the current load and wait times at medical establishments nearby. Overall the system improves the convenience of getting a medical examination for patients and healthcare professionals alike.
-
 # Architectural Tactics for Availability
 
 ## Exception Handling
@@ -361,6 +358,11 @@ class MedicalTicket( BaseModel ):
 
 # Design Diagrams Modifications
 
+## Class Diagram
+The class diagram was updated to reflect the attributes in the database for Patients, Nurses, Doctors, VT Tickets, MT Tickets, and Emergency Departments. Operations were updated to closely reflect the class' behaviour in the Mr. ED application. In addition, the VTQueue and MTQueue classes were removed from the class diagram as they were outside the scope of our project. 
+
+<img width="653" alt="Screenshot 2024-11-05 at 1 03 35 AM" src="https://github.com/user-attachments/assets/492aa1cc-ec5b-4fa7-9ad1-adb427e4d964">
+
 ## Sequence Diagrams
 For all sequence diagrams, object interactions were updated to accurately reflect the communication between them.
 ### Create/Register Account
@@ -396,7 +398,7 @@ In order to better reflect the current state of our code, we edited the relation
 
 ## Swimlane Activity Diagram
 
-<img width="785" alt="Screenshot 2024-11-05 at 12 02 22 AM" src="https://github.com/user-attachments/assets/1ff27eed-aab5-49dc-bef9-a99ce535f704">
+![image](https://github.com/user-attachments/assets/1ff27eed-aab5-49dc-bef9-a99ce535f704)
 
 Changed any reference of a Queue to Database due to our decision to remove queues from our design.
 
@@ -452,10 +454,3 @@ Removed any mention of Queues and replaced them with database.
 * Planned design patterns and availability
 * Updated diagrams
 * Implemented Enter Virtual Triage component for front and back end
-## Liam Tanner
-* Wrote patient waiting route
-* Wrote nurse triage route
-* Wrote the triage_service.py and triage_route.py in the back-end in order to connect to the MongoDB database and establish api endpoints for the nurse triaging.
-* Extensively tested triaging from the nurse perspective
-* Helped improve the enter virtual triage page.
-* Updated and wrote change descriptions for: ERD diagram, Swimlane activity diagram and Collaboration diagram
