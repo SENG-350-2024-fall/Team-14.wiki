@@ -110,7 +110,7 @@ When sending HTTP requests, the system uses Cross-Origin Resource Sharing (CORS)
 
 ## Decorator Pattern
 
-The Decorator pattern allows behavior to be added to individual objects, dynamically, without affecting the behavior of other objects from the same class. In your project, this pattern is evident in the use of decorators in FastAPI.
+The Decorator pattern allows behavior to be added to individual objects, dynamically, without affecting the behavior of other objects from the same class. In our project, this pattern is evident in the use of decorators in FastAPI.
 
 ### Example in FastAPI:
 
@@ -162,7 +162,7 @@ useEffect(() => {
 
 ## Factory Pattern
 
-The Factory pattern is used to create objects without specifying the exact class of object that will be created. In your project, this pattern is evident in the creation of `VTTicket` instances from the data fetched from the database.
+The Factory pattern is used to create objects without specifying the exact class of object that will be created. In our project, this pattern is evident in the creation of `VTTicket` instances from the data fetched from the database.
 
 ### Example in FastAPI:
 
@@ -181,7 +181,7 @@ async def get_tickets() -> List[VTTicket]:
 
 The MVC pattern separates an application into three main components: Model, View, and Controller. This separation helps in organizing the code and promoting reusability and maintainability.
 
-### Example in Your Project:
+### Example in our Project:
 
 - **Model**: The `VTTicket` model in `VirtualTriage.py` defines the structure of the data.
 
@@ -353,7 +353,6 @@ class MedicalTicket( BaseModel ):
     priority: int
     startTime: str
 ```
-
 
 
 # Design Diagrams Modifications
