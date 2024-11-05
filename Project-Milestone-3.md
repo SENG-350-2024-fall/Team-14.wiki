@@ -18,11 +18,11 @@ axios
         setMessage(error.response?.data?.detail || 'Error registering. Please try again.');
     });
 ```
-### Checklist:
+### Checklist
 * Does the component request correctly for valid requests?
 * Does the component handle exceptions for invalid requests?
 
-### Testing:
+### Testing
 1. In Enter Virtual Triage, submit a ticket as normal. Request works as normal.
 2. In `EnterVirtualTriage.js`, in the address field of the axiom post request in `handleEnter()`, and change to `http://localbadhost:8000/triage/triage-tickets`. Submit a ticket as normal. Request is denied, error message "Error registering. Please try again." is issued.
 
@@ -39,7 +39,7 @@ In our database hosting service, MongoDB Compass, we maintain replica sets of th
 <img width="1159" alt="shadow example" src="https://github.com/user-attachments/assets/37779cdf-c81e-44f8-9d8c-2ecef5b46d55">
 
 
-### Checklist:
+### Checklist
 * Are the nodes synchronized?
 * Are the nodes consistent?
 * Are the nodes maintaining communication?
