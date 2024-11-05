@@ -4,7 +4,7 @@
 
 In the frontend, every time we make a POST request with Axiom, we ensure the frontend doesn't crash if the response isn't successful.
 
-```
+```javascript
 axios
     .post('http://localhost:8000/triage/triage-tickets', data)
     .then(response => {
