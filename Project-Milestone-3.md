@@ -1,9 +1,3 @@
-## Construct incrementally
-
-This milestone is the second of three major design and construction "sprints." Your system is not expected to be complete at the end of milestone 3, but defined parts of it should be complete and deployable. Make sure that you deliberately plan the parts that you want to finish in this "sprint."
-
-On your wiki, include a page "Incremental Construction" where you describe the construction goals for the two sprints (Milestone 2, Milestone 3 and Milestone 4). Before submission, report what was achieved regarding the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
-
 ## Architectural Tactic for Availability
 
 Work through the checklist to decide how to address your system's quality attribute of Availability. Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least five architectural availability tactics. Implement the code for these five architectural tactics in your project. On your Wiki, create a section "Architecture Tactics - Availability" where you (1) include your checklist or set of questions/criteria to assess and evaluate architecture tactic, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) how you plan to test whether your quality attribute objective will be met. 
