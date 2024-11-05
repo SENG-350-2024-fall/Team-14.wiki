@@ -13,6 +13,11 @@ login and enter tell the user gracefully it didn't work
 ## Sanity Checking
 https://react-bootstrap.netlify.app/docs/forms/form-control/
 
+## Shadow
+replica set in compass
+
+## Transactions
+CORS
 
 ## Design Patterns
 
