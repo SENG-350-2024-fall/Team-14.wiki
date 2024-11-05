@@ -12,7 +12,10 @@ https://react-bootstrap.netlify.app/docs/forms/form-control/
 
 ## Shadow
 
-In our database hosting service, we maintain replica sets of the data. The database cluster has a primary node and two secondary nodes. The primary node fields read and write calls from our API, and the secondary nodes remain ready to switchover in the event of a failure. The nodes communicate via heartbeat to maintain connectivity.
+In our database hosting service, MongoDB Compass, we maintain replica sets of the data. The database cluster has a primary node and two secondary nodes. The primary node fields read and write calls from our API, and the secondary nodes remain ready to switchover in the event of a failure. The nodes communicate via heartbeat to maintain connectivity.
+
+<img width="1159" alt="shadow example" src="https://github.com/user-attachments/assets/37779cdf-c81e-44f8-9d8c-2ecef5b46d55">
+
 
 ### Checklist:
 * Are the nodes synchronized?
@@ -22,7 +25,10 @@ In our database hosting service, we maintain replica sets of the data. The datab
 * Do the nodes failover consistently and quickly enough?
 
 ### Testing
-
+1. Issue `r.status()` in the mongosh terminal to check if the each member is working properly. Each member should have a health value of `1`. One member should have `stateStr: PRIMARY`, and the other two should have `stateStr: SECONDARY`.
+2. In the terminal, issue`db.ShutdownServer()`. This shuts down the primary node. Issue `r.status()` to confirm.
+3. Attempt to register from mr_ed web app. The API call to the database works despite the primary node being down.
+4. Restart mongoDB service with `sudo systemctl start mongod` in the terminal to restore default system state.
 
 ## Transactions
 CORS
