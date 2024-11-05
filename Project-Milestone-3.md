@@ -381,6 +381,12 @@ Replaced MTQueue with the Database because it is unnecessary.
 
 In order to better reflect the current state of our code, we edited the relationships, removed some entities altogether and updated the attributes. The entities that we removed were both the medical queue and the virtual triage queue as we plan to simply sort these tickets by timestamp in order to avoid the increased complexity that comes with queues. Since these entities were connected to multiple relationships, these relationships also changed. Finally, the attributes of Patient and VT Ticket were updated.
 
+## Swimlane Activity Diagram
+
+<img width="785" alt="Screenshot 2024-11-05 at 12 02 22 AM" src="https://github.com/user-attachments/assets/1ff27eed-aab5-49dc-bef9-a99ce535f704">
+
+Changed any reference of a Queue to Database due to our decision to remove queues from our design.
+
 
 
 # Contributions
