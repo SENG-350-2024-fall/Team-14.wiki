@@ -1,4 +1,4 @@
-## Architectural Tactic for Availability
+# Architectural Tactics for Availability
 
 Work through the checklist to decide how to address your system's quality attribute of Availability. Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least five architectural availability tactics. Implement the code for these five architectural tactics in your project. On your Wiki, create a section "Architecture Tactics - Availability" where you (1) include your checklist or set of questions/criteria to assess and evaluate architecture tactic, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) how you plan to test whether your quality attribute objective will be met. 
 
@@ -19,17 +19,17 @@ replica set in compass
 ## Transactions
 CORS
 
-## Design Patterns
+# Design Patterns
 
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
 
 LIAM PUT COPILOT HERE:
 
-### 1. Decorator Pattern
+## 1. Decorator Pattern
 
 The Decorator pattern allows behavior to be added to individual objects, dynamically, without affecting the behavior of other objects from the same class. In your project, this pattern is evident in the use of decorators in FastAPI.
 
-#### Example in FastAPI:
+### Example in FastAPI:
 
 - **Route Decorators**: The `@router.get`, `@router.post`, `@router.put`, and `@router.delete` decorators in `triage_routes.py` add routing behavior to the functions they decorate.
 
@@ -51,11 +51,11 @@ app.add_middleware(
 )
 ```
 
-### 2. Observer Pattern
+## 2. Observer Pattern
 
 The Observer pattern is used to allow an object to notify other objects about changes in its state. In your project, this pattern is evident in the use of React's `useEffect` hook, which allows components to react to changes in state or props.
 
-#### Example in React:
+### Example in React:
 
 - **useEffect Hook**: The `useEffect` hook in `NurseWaiting.js` observes changes in the component's state and performs side effects like data fetching.
 
@@ -77,11 +77,11 @@ useEffect(() => {
 }, []);
 ```
 
-### 3. Factory Pattern
+## 3. Factory Pattern
 
 The Factory pattern is used to create objects without specifying the exact class of object that will be created. In your project, this pattern is evident in the creation of `VTTicket` instances from the data fetched from the database.
 
-#### Example in FastAPI:
+### Example in FastAPI:
 
 - **Creating VTTicket Instances**: The `VTTicket` model's constructor acts as a factory method to create instances of the model from the data returned by the database.
 
@@ -94,11 +94,11 @@ async def get_tickets() -> List[VTTicket]:
         raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail=str(e))
 ```
 
-### 4. Model-View-Controller (MVC) Pattern
+## 4. Model-View-Controller (MVC) Pattern
 
 The MVC pattern separates an application into three main components: Model, View, and Controller. This separation helps in organizing the code and promoting reusability and maintainability.
 
-#### Example in Your Project:
+### Example in Your Project:
 
 - **Model**: The `VTTicket` model in `VirtualTriage.py` defines the structure of the data.
 
@@ -263,10 +263,10 @@ async def delete_existing_ticket(ticket_id: int):
 ERICH PUT STATE PATTERN HERE:
 
 
-## Design Diagrams and System Description
+# Design Diagrams and System Description
 
 Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
 
-## Contributions
+# Contributions
 
 Summarize the contributions made by each team member. (Point out the sections/parts each group member was "most responsible" for.)
