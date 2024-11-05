@@ -18,6 +18,13 @@ axios
         setMessage(error.response?.data?.detail || 'Error registering. Please try again.');
     });
 ```
+### Checklist:
+* Does the component request correctly for valid requests?
+* Does the component handle exceptions for invalid requests?
+
+### Testing:
+1. In Enter Virtual Triage, submit a ticket as normal. Request works as normal.
+2. In `EnterVirtualTriage.js`, in the address field of the axiom post request in `handleEnter()`, and change to `http://localbadhost:8000/triage/triage-tickets`. Submit a ticket as normal. Request is denied, error message "Error registering. Please try again." is issued.
 
 ## Graceful Degradation
 login and enter tell the user gracefully it didn't work
