@@ -457,5 +457,5 @@ Removed any mention of Queues and replaced them with database.
 * Wrote nurse triage route
 * Wrote the triage_service.py and triage_route.py in the back-end in order to connect to the MongoDB database and establish api endpoints for the nurse triaging.
 * Extensively tested triaging from the nurse perspective
-* Helped improve the triage page from the user perspective
+* Helped improve the enter virtual triage page.
 * Updated and wrote change descriptions for: ERD diagram, Swimlane activity diagram and Collaboration diagram
