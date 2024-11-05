@@ -39,7 +39,40 @@ In the frontend, when the user enters invalid information, they are informed via
 2. In the register form, enter incorrect inputs for email and birthday. When submitting, the form displays error messages for the email and birthday fields.
 
 ## Sanity Checking
-https://react-bootstrap.netlify.app/docs/forms/form-control/
+
+While creating/registering a patient account, there are 1-2 sanity checks that occur per field. These include:
+* Full Name: There must be a name input, a first and last name (two words), and all alphabetical letters.
+* Date of Birth: There must be a valid date of birth provided in the format YYYY/MM/DD.
+* Gender: Male, Female, or Prefer not to say is selected.
+* Street Address: A street address must be provided.
+* City: A city must be provided (a word with only alphabetical letters).
+* Province: A province must be provided (a word with only alphabetical letters).
+* Country: A country must be provided (a word with only alphabetical letters).
+* Postal Code: A postal code must be provided in the format A1A 1A1. 
+* Health Number: A 9 digit number must be provided.
+* Email: A email must be provided ('@' and '.' must exist within the email).
+* Password: A password must be provided. 
+
+### Checklist
+* Does the sanity check verify user input exists in every field?
+* Does the sanity check verify that the user provides correct input within the correct parameters in every field?
+* Does the sanity check provide an error message if the user's input is incorrect?
+* Are the error messages descriptive?
+
+### Testing
+1. Start the app and go to the Register page.
+2. Starting at the "Full Name" field, input only the first name, full name with only alphabetical letters, and full name with numbers.
+3. All previous fields should have correct input. To test the "Date of Birth", input a valid birthday in the correct format, a valid birthday in an incorrect format, a year later than 2024, an invalid month, "1" as month, an invalid day, and "1" as day. 
+4. All previous fields should have correct input. To test the "Gender" field, select an option and don't select any option. 
+5. All previous fields should have correct input. To test the "Street Address" field, enter input.
+6. All previous fields should have correct input. To test the "City" field, enter input with only alphabetical letters and with numbers. 
+7. All previous fields should have correct input. To test the "Province" field, enter input with only alphabetical letters and with numbers. 
+8. All previous fields should have correct input. To test the "Country" field, enter input with only alphabetical letters and with numbers. 
+9. All previous fields should have correct input. To test the "Postal Code" field, enter input in the format A1A 1A1 and not in the format.
+10. All previous fields should have correct input. To test the "Health Number" field, enter input with 9 digits, without 9 digits, and with letters.
+11. All previous fields should have correct input. To test the "Email" field, enter input with both '@' and '.', without '@', without '.', without both '@' and '.'.
+12. All previous fields should have correct input. To test the "Password" field, enter input.
+13. In addition to all fields, test if the account isn't created when one of the fields is missing input entirely.
 
 ## Shadow
 
