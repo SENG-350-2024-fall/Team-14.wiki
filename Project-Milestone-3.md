@@ -1,3 +1,6 @@
+# System Description
+The Mr. ED application helps healthcare professionals efficiently manage patient triage by displaying a list of incoming tickets with essential patient details. Nurses can view each patient’s symptoms, and other relevant information, assess the severity of their condition, and assign a priority level. Once prioritized, the nurse submits the ticket, which triggers the process for further medical attention. The app is designed to be intuitive, with a simple and responsive interface that makes it easy for healthcare staff to quickly review and prioritize patient needs, ensuring urgent cases are attended to promptly and streamlining the overall workflow in busy medical settings. Furthermore, the application displays the current load and wait times at medical establishments nearby. Overall the system improves the convenience of getting a medical examination for patients and healthcare professionals alike.
+
 # Architectural Tactics for Availability
 
 ## Exception Handling
