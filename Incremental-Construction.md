@@ -14,3 +14,5 @@ This milestone is one of three major design and construction sprints. Your syste
 **Milestone 3**
 
 At the end of Milestone 3, we have implemented the majority of the application functionality. We divided the major features amongst our members for each person to implement. These features include: registering an account, logging into an account, viewing emergency department wait times, and registering for the virtual triage. Together, these features will make up about 80% of our total code.
+
+In this milestone the majority of the planned features were implemented. In the next sprint, we hope to complete the rest of the features such as the doctor ticket viewing and patient notification, as well as minor bug fixes and styling. By the end of the next milestone, we will have a complete and fully functional web application.
