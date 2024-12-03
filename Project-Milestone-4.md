@@ -12,6 +12,93 @@ All stakeholders must have their concerns, roles, and interests represented with
 
 ### 4a. Questions
 #### Respondents: All Stakeholders
+1. List all your concerns corresponding to the architecture. Are all these concerns addressed?
+**
+2. ​​Is the architecture documentation clear and understandable?
+*The architecture documentation is very easy to read and explains the architecture very well. There was a clear understanding of the architecture once finished reading the architecture package.*
+3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?
+*There are a few inconsistencies between the architecture diagrams and current architecture. Specifically, the sequence diagrams and class diagram.
+4. Does the architecture meet all needs of the stakeholders?
+*Yes, the architecture meets all the needs of the stakeholders. *
+5. Does the architecture protect my data?
+*No.*
+6. List potential risks that you see arising from our architecture?
+*No data protection and patients do not get a warning when they need to be at the hospital soon (being next in line).*
+
+#### Respondents: Medical Personal
+1. Does the architecture follow industry standards and guidelines?
+*No data protection, which is critical with industry standards and guidelines.*
+2. Are there any potential risks with the current implementation that are not addressed?
+*Yes, no data protection and no notification when user is next in line (come to hospital now).*
+3. How easily can the architecture accommodate future change?
+*Very easily.*
+
+#### Respondents: Medical Clientele
+1. Is the architecture an improvement to the current method used?
+*Yes, the architecture is an improvement to the current method used.*
+2. Is the architecture efficient and easy to use?
+*Yes.*
+
+### 4b. Expected Answer
+For any concerns listed by the stakeholders, they should be properly addressed. The documentation should be clear and understandable. The diagrams, descriptions and models should be consistent. The architecture should meet the needs of the stakeholders. The architecture should protect stakeholder data. The risks from our architecture should be properly addressed. The architecture should follow industry standards and guidelines. The architecture should be future-proof. The architecture should improve upon the currently used method. The architecture should be efficient and easy to use.
+
+### 4c Criticality
+Questions concerning baseline architecture function are most important, followed by questions concerning industry standard, followed by questions concerning ease of use.
+
+### 5. Advice
+This question set is appropriate for determining the needs of our stakeholders and whether or not they have been met. It ensures that concerns regarding functionality, data protection, and usability are addressed comprehensively. Additionally, it highlights areas for improvement by evaluating alignment with industry standards and accommodating future changes. By systematically documenting stakeholder feedback, this process fosters collaboration and supports informed decision-making to refine the architecture.
+
+
+# Architecture Package Second Review
+
+### 1. Question Set Name: Capturing Stakeholder Concerns
+
+### 2. Purpose:
+The purpose of this question set is to assess how effectively the Mr. ED architecture addresses stakeholders' concerns and interests, as well as to evaluate their overall satisfaction.
+
+### 3. Stakeholders and Concerns:
+All stakeholders must have their concerns, roles, and interests represented within the architecture for the Mr. ED application.
+
+### 4a. Questions
+#### Respondents: All Stakeholders
+1. List all your concerns corresponding to the architecture. Are all these concerns addressed?
+*Scope*
+2. ​​Is the architecture documentation clear and understandable?
+*Yes, it was very clear.*
+3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?
+*A few within the sequence diagrams.*
+4. Does the architecture meet all needs of the stakeholders?
+*Although it might not meet all the wants like a map etc. It definitely meets the fundamental needs of all stakeholders.*
+5. Does the architecture protect my data?
+*No.*
+6. List potential risks that you see arising from our architecture?
+*No data protection.*
+
+#### Respondents: Medical Personal
+1. Does the architecture follow industry standards and guidelines?
+*Although the architecture does well at following the industry standards and guidelines, it falls short with data protection. There is no architecture present to secure user data.*
+2. Are there any potential risks with the current implementation that are not addressed?
+*Yes, there is no data protection and cybersecurity. *
+3. How easily can the architecture accommodate future change?
+*It can accomodate future easily. For examples, new priorities and emergency departments can be implemented easily.*
+
+#### Respondents: Medical Clientele
+1. Is the architecture an improvement to the current method used?
+*Yes, because there is no method currently that allows patients to enter emergency triage virtually. *
+2. Is the architecture efficient and easy to use?
+*Yes, it is very simple.*
+
+### 4b. Expected Answer
+For any concerns listed by the stakeholders, they should be properly addressed. The documentation should be clear and understandable. The diagrams, descriptions and models should be consistent. The architecture should meet the needs of the stakeholders. The architecture should protect stakeholder data. The risks from our architecture should be properly addressed. The architecture should follow industry standards and guidelines. The architecture should be future-proof. The architecture should improve upon the currently used method. The architecture should be efficient and easy to use.
+
+### 4c Criticality
+Questions concerning baseline architecture function are most important, followed by questions concerning industry standard, followed by questions concerning ease of use.
+
+### 5. Advice
+This question set is appropriate for determining the needs of our stakeholders and whether or not they have been met. It ensures that concerns regarding functionality, data protection, and usability are addressed comprehensively. Additionally, it highlights areas for improvement by evaluating alignment with industry standards and accommodating future changes. By systematically documenting stakeholder feedback, this process fosters collaboration and supports informed decision-making to refine the architecture.
+
+##### Hello
+
 
 # Design Diagrams Modifications
 
