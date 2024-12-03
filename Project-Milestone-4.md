@@ -12,7 +12,7 @@ All stakeholders must have their concerns, roles, and interests represented with
 
 ### 4a. Questions
 #### Respondents: All Stakeholders
-1. List all your concerns corresponding to the architecture. Are all these concerns addressed? <br>*Answer: No data protection, no notification for when patient is next in line.*
+1. List all your concerns corresponding to the architecture. Are all these concerns addressed? <br>*Answer: No data protection, no notification for when patient is next in line. Yes, the concerns are addressed.*
 2. ​​Is the architecture documentation clear and understandable?<br>*Answer: The architecture documentation is very easy to read and explains the architecture very well. There was a clear understanding of the architecture once finished reading the architecture package.*
 3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?<br>*Answer: There are a few inconsistencies between the architecture diagrams and current architecture. Specifically, the sequence diagrams and class diagram.*
 4. Does the architecture meet all needs of the stakeholders?<br>*Answer: Yes, the architecture meets all the needs of the stakeholders.*
@@ -50,7 +50,7 @@ All stakeholders must have their concerns, roles, and interests represented with
 
 ### 4a. Questions
 #### Respondents: All Stakeholders
-1. List all your concerns corresponding to the architecture. Are all these concerns addressed?<br>*Answer: Scope*
+1. List all your concerns corresponding to the architecture. Are all these concerns addressed?<br>*Answer: No data protection. This concern is addressed in the architecture package.*
 2. ​​Is the architecture documentation clear and understandable?<br>*Answer: Yes, it was very clear.*
 3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?<br>*Answer: A few within the sequence diagrams.*
 4. Does the architecture meet all needs of the stakeholders?<br>*Answer: Although it might not meet all the wants like a map etc. It definitely meets the fundamental needs of all stakeholders.*
@@ -76,7 +76,12 @@ Questions concerning baseline architecture function are most important, followed
 This question set is appropriate for determining the needs of our stakeholders and whether or not they have been met. It ensures that concerns regarding functionality, data protection, and usability are addressed comprehensively. Additionally, it highlights areas for improvement by evaluating alignment with industry standards and accommodating future changes. By systematically documenting stakeholder feedback, this process fosters collaboration and supports informed decision-making to refine the architecture.
 
 # Architecture Package Review: Analysis and Comparison
-
+The following is an analysis and comparison of the architecture package reviews completed by two different groups:
+* The architecture documentation was clear, simple, and understandable to read. 
+* Both groups were concerned about data protection and security. Currently, this is out of scope for our project.
+* Group 1 is concerned that the patient will not be notified when they are next in line to be seen by a doctor at the hospital. However, the patient is notified whenever their spot in line changes. When the patient is 1st in line, that means they are next. Thus, a patient can choose when they believe they should go to the hospital depending on their place in line and distance from their chosen hospital.
+* Both groups identified inconsistencies between the architecture diagrams and architecture, including the class diagram (noted by Group 1) and the sequence diagrams (noted by Group 1 and 2). This has since been fixed.
+* Both groups recognized that the architecture can accomodate future change easily.
 
 
 # Design Diagrams Modifications
