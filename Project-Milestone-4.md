@@ -50,32 +50,21 @@ All stakeholders must have their concerns, roles, and interests represented with
 
 ### 4a. Questions
 #### Respondents: All Stakeholders
-1. List all your concerns corresponding to the architecture. Are all these concerns addressed?
-*Scope*
-2. ​​Is the architecture documentation clear and understandable?
-*Yes, it was very clear.*
-3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?
-*A few within the sequence diagrams.*
-4. Does the architecture meet all needs of the stakeholders?
-*Although it might not meet all the wants like a map etc. It definitely meets the fundamental needs of all stakeholders.*
-5. Does the architecture protect my data?
-*No.*
-6. List potential risks that you see arising from our architecture?
-*No data protection.*
+1. List all your concerns corresponding to the architecture. Are all these concerns addressed?<br>*Answer: Scope*
+2. ​​Is the architecture documentation clear and understandable?<br>*Answer: Yes, it was very clear.*
+3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?<br>*Answer: A few within the sequence diagrams.*
+4. Does the architecture meet all needs of the stakeholders?<br>*Answer: Although it might not meet all the wants like a map etc. It definitely meets the fundamental needs of all stakeholders.*
+5. Does the architecture protect my data?<br>*Answer: No.*
+6. List potential risks that you see arising from our architecture?<br>*Answer: No data protection.*
 
 #### Respondents: Medical Personal
-1. Does the architecture follow industry standards and guidelines?
-*Although the architecture does well at following the industry standards and guidelines, it falls short with data protection. There is no architecture present to secure user data.*
-2. Are there any potential risks with the current implementation that are not addressed?
-*Yes, there is no data protection and cybersecurity. *
-3. How easily can the architecture accommodate future change?
-*It can accomodate future easily. For examples, new priorities and emergency departments can be implemented easily.*
+1. Does the architecture follow industry standards and guidelines?<br>*Answer: Although the architecture does well at following the industry standards and guidelines, it falls short with data protection. There is no architecture present to secure user data.*
+2. Are there any potential risks with the current implementation that are not addressed?<br>*Answer: Yes, there is no data protection and cybersecurity. *
+3. How easily can the architecture accommodate future change?<br>*Answer: It can accomodate future easily. For examples, new priorities and emergency departments can be implemented easily.*
 
 #### Respondents: Medical Clientele
-1. Is the architecture an improvement to the current method used?
-*Yes, because there is no method currently that allows patients to enter emergency triage virtually. *
-2. Is the architecture efficient and easy to use?
-*Yes, it is very simple.*
+1. Is the architecture an improvement to the current method used?<br>*Answer: Yes, because there is no method currently that allows patients to enter emergency triage virtually. *
+2. Is the architecture efficient and easy to use?<br>*Answer: Yes, it is very simple.*
 
 ### 4b. Expected Answer
 For any concerns listed by the stakeholders, they should be properly addressed. The documentation should be clear and understandable. The diagrams, descriptions and models should be consistent. The architecture should meet the needs of the stakeholders. The architecture should protect stakeholder data. The risks from our architecture should be properly addressed. The architecture should follow industry standards and guidelines. The architecture should be future-proof. The architecture should improve upon the currently used method. The architecture should be efficient and easy to use.
