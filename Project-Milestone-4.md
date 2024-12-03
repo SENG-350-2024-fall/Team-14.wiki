@@ -14,19 +14,19 @@ All stakeholders must have their concerns, roles, and interests represented with
 #### Respondents: All Stakeholders
 1. List all your concerns corresponding to the architecture. Are all these concerns addressed? <br>*Answer: No data protection, no notification for when patient is next in line.*
 2. ​​Is the architecture documentation clear and understandable?<br>*Answer: The architecture documentation is very easy to read and explains the architecture very well. There was a clear understanding of the architecture once finished reading the architecture package.*
-3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?<br>*There are a few inconsistencies between the architecture diagrams and current architecture. Specifically, the sequence diagrams and class diagram.*
-4. Does the architecture meet all needs of the stakeholders?<br>*Yes, the architecture meets all the needs of the stakeholders. *
-5. Does the architecture protect my data?<br>*No.*
-6. List potential risks that you see arising from our architecture?<br>*No data protection and patients do not get a warning when they need to be at the hospital soon (being next in line).*
+3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?<br>*Answer: There are a few inconsistencies between the architecture diagrams and current architecture. Specifically, the sequence diagrams and class diagram.*
+4. Does the architecture meet all needs of the stakeholders? <br>*Answer: Yes, the architecture meets all the needs of the stakeholders. *
+5. Does the architecture protect my data?<br>*Answer: No.*
+6. List potential risks that you see arising from our architecture?<br>*Answer: No data protection and patients do not get a warning when they need to be at the hospital soon (being next in line).*
 
 #### Respondents: Medical Personal
-1. Does the architecture follow industry standards and guidelines?<br>*No data protection, which is critical with industry standards and guidelines.*
-2. Are there any potential risks with the current implementation that are not addressed?<br>*Yes, no data protection and no notification when user is next in line (come to hospital now).*
-3. How easily can the architecture accommodate future change?<br>*Very easily.*
+1. Does the architecture follow industry standards and guidelines?<br>*Answer: No data protection, which is critical with industry standards and guidelines.*
+2. Are there any potential risks with the current implementation that are not addressed?<br>*Answer: Yes, no data protection and no notification when user is next in line (come to hospital now).*
+3. How easily can the architecture accommodate future change?<br>*Answer: Very easily.*
 
 #### Respondents: Medical Clientele
-1. Is the architecture an improvement to the current method used?<br>*Yes, the architecture is an improvement to the current method used.*
-2. Is the architecture efficient and easy to use?<br>*Yes.*
+1. Is the architecture an improvement to the current method used?<br>*Answer: Yes, the architecture is an improvement to the current method used.*
+2. Is the architecture efficient and easy to use?<br>*Answer: Yes.*
 
 ### 4b. Expected Answer
 For any concerns listed by the stakeholders, they should be properly addressed. The documentation should be clear and understandable. The diagrams, descriptions and models should be consistent. The architecture should meet the needs of the stakeholders. The architecture should protect stakeholder data. The risks from our architecture should be properly addressed. The architecture should follow industry standards and guidelines. The architecture should be future-proof. The architecture should improve upon the currently used method. The architecture should be efficient and easy to use.
