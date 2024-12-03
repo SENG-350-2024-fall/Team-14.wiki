@@ -13,9 +13,11 @@ All stakeholders must have their concerns, roles, and interests represented with
 ### 4a. Questions
 #### Respondents: All Stakeholders
 1. List all your concerns corresponding to the architecture. Are all these concerns addressed?
-**
+####
+*Answer: No data protection, no notification for when patient is next in line.*
 2. ​​Is the architecture documentation clear and understandable?
-*The architecture documentation is very easy to read and explains the architecture very well. There was a clear understanding of the architecture once finished reading the architecture package.*
+####
+*Answer: The architecture documentation is very easy to read and explains the architecture very well. There was a clear understanding of the architecture once finished reading the architecture package.*
 3. Are there any inconsistencies between the architecture diagrams, textual descriptions, and models?
 *There are a few inconsistencies between the architecture diagrams and current architecture. Specifically, the sequence diagrams and class diagram.
 4. Does the architecture meet all needs of the stakeholders?
