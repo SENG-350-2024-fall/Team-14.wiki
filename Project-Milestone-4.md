@@ -59,11 +59,11 @@ All stakeholders must have their concerns, roles, and interests represented with
 
 #### Respondents: Medical Personal
 1. Does the architecture follow industry standards and guidelines?<br>*Answer: Although the architecture does well at following the industry standards and guidelines, it falls short with data protection. There is no architecture present to secure user data.*
-2. Are there any potential risks with the current implementation that are not addressed?<br>*Answer: Yes, there is no data protection and cybersecurity. *
+2. Are there any potential risks with the current implementation that are not addressed?<br>*Answer: Yes, there is no data protection and cybersecurity.*
 3. How easily can the architecture accommodate future change?<br>*Answer: It can accomodate future easily. For examples, new priorities and emergency departments can be implemented easily.*
 
 #### Respondents: Medical Clientele
-1. Is the architecture an improvement to the current method used?<br>*Answer: Yes, because there is no method currently that allows patients to enter emergency triage virtually. *
+1. Is the architecture an improvement to the current method used?<br>*Answer: Yes, because there is no method currently that allows patients to enter emergency triage virtually.*
 2. Is the architecture efficient and easy to use?<br>*Answer: Yes, it is very simple.*
 
 ### 4b. Expected Answer
