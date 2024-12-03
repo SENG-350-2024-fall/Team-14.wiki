@@ -14,7 +14,7 @@ All stakeholders must have their concerns, roles, and interests represented with
 #### Respondents: All Stakeholders
 1. List all your concerns corresponding to the architecture. Are all these concerns addressed?
 ####
-*Answer: No data protection, no notification for when patient is next in line.*
+>>*Answer: No data protection, no notification for when patient is next in line.*
 2. ​​Is the architecture documentation clear and understandable?
 ####
 *Answer: The architecture documentation is very easy to read and explains the architecture very well. There was a clear understanding of the architecture once finished reading the architecture package.*
