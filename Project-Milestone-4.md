@@ -1,9 +1,17 @@
 # Architecture Documentation Package
 
-# Architecture Package Review
+# Architecture Package First Review
 
-### 1. Question Set Name: 
-Capturing Stakeholder Concerns
+### 1. Question Set Name: Capturing Stakeholder Concerns
+
+### 2. Purpose:
+The purpose of this question set is to assess how effectively the Mr. ED architecture addresses stakeholders' concerns and interests, as well as to evaluate their overall satisfaction.
+
+### 3. Stakeholders and Concerns:
+All stakeholders must have their concerns, roles, and interests represented within the architecture for the Mr. ED application.
+
+### 4a. Questions
+#### Respondents: All Stakeholders
 
 # Design Diagrams Modifications
 
