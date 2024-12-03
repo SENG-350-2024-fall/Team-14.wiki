@@ -30,7 +30,7 @@ The Mr. ED web application is now complete and fully functional.
 ** It is very important to note that this web application will not function without our MongoDB database. If needed, we can come to campus and demo it. **
 
 # Contribution Summary
-* Ashley: Worked on the doctor view feature so the doctor can select and view medical ticket details. Completed documentation in the Wiki, including the Incremental Construction and a description of our final implementation. Conducted the review of the architectural package.
+* Ashley: Worked on the doctor view feature so the doctor can select and view medical ticket details. Performed testing on the web application. Completed documentation in the Wiki, including the Incremental Construction and a description of our final implementation. Conducted the review of the architectural package.
 * Liam:
 * Erich:
 * Issac:
