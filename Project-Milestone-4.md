@@ -86,6 +86,13 @@ The following is an analysis and comparison of the architecture package reviews 
 
 # Design Diagrams Modifications
 
+## ERD
+
+![Screenshot 2024-12-04 at 3 19 01 PM](https://github.com/user-attachments/assets/46018262-e99f-4c14-8a00-f496566453ec)
+
+
+This final rendition of the Entity Relationship Diagram was required, as we made several changes to the structure of our data from Milstone 3. Firstly, we eliminated the admin portion of the ERD altogether. Instead of having an admin class, our group members act as administrators, creating and deleting nurse and doctor accounts as needed. Furthermore, "doctor", "nurse" and "patient" were all generalized to "user" which carries the attribute "userType" in order to differentiate patients, doctors and nurses. In addition to these major changes, some attributes were added to all the remaining entities in order to reflect their state in our database. The most critical addition was the "inTriage" boolean, added to "users" which is a state variable that manages whether a user is eligible to submit a triage form or not. Having this distinction between users is essential as it ensures that each patient has no more than 1 instance of a ticket being processed at one time.
+
 # Final Implementation of the Mr. ED System
 Specify the remaining implementation goals for this last sprint. Implement them and comment on the completion. Describe what goals were in the previous sprints, why they were shifted, and when they were completed.
 
