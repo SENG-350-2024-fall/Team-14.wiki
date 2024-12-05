@@ -86,6 +86,12 @@ The following is an analysis and comparison of the architecture package reviews 
 
 # Design Diagrams Modifications
 
+## Class Diagram
+
+![Screenshot 2024-12-04 at 5 25 52 PM](https://github.com/user-attachments/assets/47d24f7f-1d31-4701-8847-feeb903dd31a)
+
+This class diagram demonstrates the use of multiple design patterns in the system. The Factory Pattern is evident in the createVT() method, abstracting the creation of virtual triage tickets. The State Pattern is represented by transitions in ticket states, such as prioritization in MedicalTicket. The system follows the MVC Pattern, separating data models (User, VT Ticket, MedicalTicket) from logic (e.g., register(), login()) and connecting to the React frontend for rendering. While the Decorator Pattern and Observer Pattern are primarily implemented in the API and frontend, this diagram reflects the extensibility and event-driven nature of the system’s architecture.
+
 ## ERD
 
 ![Screenshot 2024-12-04 at 3 19 01 PM](https://github.com/user-attachments/assets/46018262-e99f-4c14-8a00-f496566453ec)
@@ -120,6 +126,6 @@ The Mr. ED web application is now complete and fully functional.
 
 # Contribution Summary
 * Ashley: Worked on the doctor view feature so the doctor can select and view medical ticket details. Performed testing on the web application. Completed documentation in the Wiki, including the Incremental Construction and a description of our final implementation. Conducted the review of the architectural package.
-* Liam:
+* Liam: Implemented the front and back end code necessary for the nurse point of view (viewing all triages, opening one, assigning it a priority and creating a medical ticket out of it). Also implemented all of the emergency department code (front and back end as well), allowing Mr ED to display the wait time of each emergency department based on the number of active medical tickets that reference it. Updated the ERD and Class diagram and wrote descriptions of both.
 * Erich:
 * Issac:
