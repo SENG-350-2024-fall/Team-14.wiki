@@ -284,10 +284,7 @@ The component and connector view and allocation view are related in the sense th
 
 <table>
   <tr>
-   <td colspan="2" >This section provides citations for each reference document. \
-All references should be anchored (using <code>&lt;div id="short_name">Short name&lt;/div></code> so they can be linked or transcluded from other pages. \
-To link to a term just write this: <code>[[Referenced_Materials#short_name|Short name]]</code>.
-   </td>
+   <td colspan="2" >This section provides citations for each reference document.</td>
   </tr>
   <tr>
    <td><strong>Short Name</strong>
@@ -345,15 +342,9 @@ To link to a term just write this: <code>[[Referenced_Materials#short_name|Short
 
 Below is a graphical representation of the “Mister Ed” system’s module architecture and the data relationships between each.
 
+![Modules](https://github.com/user-attachments/assets/4619d375-8b7f-4f7e-97f0-9b010799fe86)
 
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
-
-Diagram ?: Module View
+Diagram 1: Module View
 
 
 #### **Element Catalog**
@@ -427,14 +418,8 @@ Diagram ?: Module View
 
 The diagram below represents the Component and Connector View of the “Mister Ed” system. It shows runtime interactions between the key components and external entities.
 
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
+![Components](https://github.com/user-attachments/assets/ca5519b8-f9c3-47f7-94b4-25b838c9e4d6)
+Diagram 2: Component and Connector View
 
 #### **Element Catalog**
 
@@ -514,14 +499,8 @@ This view is a higher-level refinement of the Modular View, detailing runtime in
 
 The diagram below illustrates how the software is allocated across physical and virtual nodes. It shows a graphical representation of the system’s deployment.
 
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
-
+![Allocation](https://github.com/user-attachments/assets/0ecdb019-ec89-4655-b805-c83be893fcbb)
+Diagram 3: Allocation View
 
 #### Element Catalog
 
