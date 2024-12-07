@@ -264,12 +264,12 @@ This SAD is organized into the following seven sections:
 Each of the views specified in Views provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the views give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the views. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
 
 
-### **Mapping Between **Module view** and **Component and Connector View
+### Mapping Between Module view and Component and Connector View
 
 The module view and component and connector view are related in the sense that the latter describes the implementation of each module. Each module has a frontend and backend component that interacts with the rest of the application as depicted in the component and connector view, with the exception of the data storage module which is depicted as the data storage component.
 
 
-### **Mapping Between **Module View** and **Allocation View
+### Mapping Between Module View and Allocation View
 
 The allocation view describes the physical deployment of the application. The physical allocation of each module within the module view can be described within the frontend and backend servers, with the exception of the data storage module which is described by the database server.
 
