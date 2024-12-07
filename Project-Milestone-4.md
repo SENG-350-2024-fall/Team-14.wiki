@@ -674,5 +674,5 @@ The Mr. ED web application is now complete and fully functional.
 # Contribution Summary
 * Ashley: Worked on the doctor view feature so the doctor can select and view medical ticket details. Performed testing on the web application. Completed documentation in the Wiki, including the Incremental Construction and a description of our final implementation. Conducted the review of the architectural package.
 * Liam: Implemented the front and back end code necessary for the nurse point of view (viewing all triages, opening one, assigning it a priority and creating a medical ticket out of it). Also implemented all of the emergency department code (front and back end as well), allowing Mr ED to display the wait time of each emergency department based on the number of active medical tickets that reference it. Updated the ERD and Class diagram and wrote descriptions of both.
-* Erich:
+* Erich: Contributed to the front and back end for the nurse point of view, also assisted in the backend implementation of the medical tickets. Wrote the architecture package document for the wiki.
 * Issac:
